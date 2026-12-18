@@ -6,9 +6,9 @@ on:
     branches:
       - main
   push:
-  branches:
-    - main
-    - feature/hemanth-repo-foundation
+    branches:
+      - main
+      - feature/hemanth-repo-foundation
 
 jobs:
   backend-check:
