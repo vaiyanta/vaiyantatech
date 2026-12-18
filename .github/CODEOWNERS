@@ -1,0 +1,35 @@
+# Repository configuration - Hemanth G M
+/.github/                         @hemanthgm914856
+
+# Backend
+/backend/app/core/                @hemanthgm914856
+/backend/app/auth/                @hemanthgm914856
+/backend/app/assessments/         @wolfeyesbiz
+/backend/app/chatbot/             @riyanmandanna01
+/backend/app/ingestion/           @jeevithajeevitha3420-create
+/backend/app/notifications/       @jeevithajeevitha3420-create
+/backend/app/management/          @tejalkv0
+/backend/app/roadmap/             @yoginikumar0608-gh
+/backend/app/announcements/       @yoginikumar0608-gh
+/backend/app/attendance/          @yoginikumar0608-gh
+/backend/app/reports/             @yoginikumar0608-gh
+/backend/app/audit/               @yoginikumar0608-gh
+
+# Database
+/supabase/migrations/             @sungjinwoo0001 @hemanthgm914856
+/supabase/seed/                   @yoginikumar0608-gh
+/backend/tests/isolation/         @yoginikumar0608-gh
+
+# Frontend
+/web/components/ui/               @thejkv26
+/web/app/student/                 @sungjinwoo0001
+/web/app/student/chatbot/         @jeevithajeevitha3420-create
+/web/components/notifications/    @jeevithajeevitha3420-create
+/web/app/trainer/                 @thejkv26
+/web/app/admin/                   @smpreksha139-star
+/web/app/admin/reports/           @yoginikumar0608-gh
+/web/app/admin/audit/              @yoginikumar0608-gh
+
+# Documentation and marketing
+/docs/                            @anniraspoorthik670-web
+/marketing/                       @anniraspoorthik670-web
