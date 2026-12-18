@@ -1,0 +1,50 @@
+
+name: Vaiyanta CI
+
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+
+jobs:
+  backend-check:
+    name: Backend checks
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check backend files
+        run: |
+          python -m compileall -q backend
+          echo "Backend Python syntax check passed."
+
+  frontend-check:
+    name: Frontend checks
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Check frontend files
+        run: |
+          if find web -name "*.json" -print -quit | grep -q .; then
+            echo "Frontend configuration files found."
+          else
+            echo "No frontend configuration files yet; skipping."
+          fi
